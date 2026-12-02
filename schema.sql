@@ -29,7 +29,7 @@ CREATE TABLE reservations (
   res_time TIME NOT NULL,
   party_size INT NOT NULL,
   status ENUM('Confirmed','Cancelled') NOT NULL DEFAULT 'Confirmed',
-  FOREIGN KEY (customer_id) REFERENCES customers(customer_id),
+  FOREIGN KEY (customer_id) REFERENCES customers(customer_id)
 );
 CREATE TABLE orders (
   order_id INT AUTO_INCREMENT PRIMARY KEY,
@@ -46,7 +46,7 @@ CREATE TABLE order_items (
   FOREIGN KEY (product_id) REFERENCES products(product_id)
 );
 
-INSERT INTO categories(name) VALUES ('Clocks'),('Gloves'),('Money'),('Food'),('Menorahs'),;
+INSERT INTO categories(name) VALUES ('Clocks'),('Gloves'),('Money'),('Food'),('Menorahs');
 INSERT INTO products(category_id,name,description,price,stock) VALUES
 (1,'Vintage Cuckoo Clock','Hand made by my granny in 1949, absolute weapon at clockmaking',200.00,3),
 (1,'Mahogany Grandfather Clock','A true masterpiece of horology and craftsmanship',1500.00,5),
@@ -61,4 +61,4 @@ INSERT INTO customers(name,email,phone) VALUES
 INSERT INTO reservations(customer_id,res_date,res_time,party_size) VALUES
 (1,'2026-12-05','19:00',4),(2,'2026-12-05','20:00',2);
 INSERT INTO orders(customer_id,order_date) VALUES (1,'2026-11-20 19:30:00'),(2,'2026-11-21 20:15:00');
-INSERT INTO order_items VALUES (1,3,2),(1,4,2),(1,6,2),(2,5,1),(2,9,2);
+INSERT INTO order_items VALUES (1,3,2),(1,4,2),(1,6,2),(2,5,1),(2,7,2);
