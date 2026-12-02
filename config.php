@@ -1,7 +1,7 @@
 <?php
 // Database connection (edit user/password for your server)
 try {
-    $pdo = new PDO('mysql:host=localhost;dbname=restaurant;charset=utf8mb4', 'root', '', [
+    $pdo = new PDO('mysql:host=localhost;dbname=doodads;charset=utf8mb4', 'root', '', [
         PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
         PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
     ]);
