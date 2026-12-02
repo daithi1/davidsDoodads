@@ -46,7 +46,7 @@ CREATE TABLE order_items (
   FOREIGN KEY (product_id) REFERENCES products(product_id)
 );
 
-INSERT INTO categories(name) VALUES ('Clocks'),('Gloves'),('Money'),('Food'),('Menorahs');
+INSERT INTO categories(name) VALUES ('Clocks'),('Gloves'),('Money'),('Food'),('Menorahs'),('Trinkets'),('Puzzles'),('Decoration');
 INSERT INTO products(category_id,name,description,price,stock) VALUES
 (1,'Vintage Cuckoo Clock','Hand made by my granny in 1949, absolute weapon at clockmaking',200.00,3),
 (1,'Mahogany Grandfather Clock','A true masterpiece of horology and craftsmanship',1500.00,5),
@@ -54,7 +54,16 @@ INSERT INTO products(category_id,name,description,price,stock) VALUES
 (2,'Left hand glove','The finest left hand glove in all of Limerick. Manufactured right here at Davids Doodads. Right hand glove not included',100.00,0),
 (3,'10 Euro','The best 10 euro notes in Ireland, or your money back guaranteed!',20.00,60),
 (4,'Vintage Papa Johns slice','Aged for 10 years, with an exquisite earthy taste and squishy texture',500.00,7),
-(4,'Half eaten rotisserie chicken','taste tested by Maurice for quality assurance',10.50,1);
+(4,'Half eaten rotisserie chicken','Taste tested by Maurice for quality assurance',10.50,1),
+(5, 'Caltrops','Can be used for whatever your heart desires',2.50,500),
+(5, 'Cinder Block','Useful for building structures if needed',22.00,12),
+(5, 'Harpoon Gun','You never know when a fish might show up',249.99,3),
+(6, 'Jigsaw','Fun for all the family!',23.50,5),
+(7, 'Poster','Poster of a cat',5.00,3),
+(7, 'Decorative Bicycle','Can be hung on a wall or propped up outside',85.00,2),
+(2, 'Thimble','A very small glove for just your thumb!',0.50,33),
+(7, 'Porcelain Kangaroo','A lovely little decorative piece for the living room',29.99,8)
+;
 INSERT INTO customers(name,email,phone) VALUES
 ('Aoife Byrne','aoife@example.com','0851234567'),
 ('Sean Murphy','sean@example.com','0867654321');
