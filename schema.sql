@@ -1,4 +1,3 @@
--- Restaurant database (3NF). Import in phpMyAdmin or: mysql -u root < schema.sql
 CREATE DATABASE IF NOT EXISTS restaurant CHARACTER SET utf8mb4;
 USE restaurant;
 DROP TABLE IF EXISTS order_items, orders, reservations, restaurant_tables, customers, menu_items, categories;
@@ -22,11 +21,7 @@ CREATE TABLE customers (
   email VARCHAR(100) NOT NULL UNIQUE,
   phone VARCHAR(20)
 );
-CREATE TABLE restaurant_tables (
-  table_id INT AUTO_INCREMENT PRIMARY KEY,
-  table_number INT NOT NULL UNIQUE,
-  seats INT NOT NULL
-);
+
 CREATE TABLE reservations (
   reservation_id INT AUTO_INCREMENT PRIMARY KEY,
   customer_id INT NOT NULL,
