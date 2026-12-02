@@ -1,19 +1,29 @@
 *{box-sizing:border-box}
-body{font-family:Georgia,serif;margin:0;background:#faf6f0;color:#2b2b2b}
-header{background:#8b1e1e;color:#fff;padding:1rem 2rem}
+
+body{font-family:Georgia,Serif;margin:0;background:linear-gradient(to bottom,#E9C7CF,#fff) no-repeat fixed;colour:000000}
+
+header{font-family:Lucida Handwriting,Cursive;text-align:center;background:#3A2A2F;color:#D4AF37;padding:1rem 2rem}
 header h1{margin:0 0 .5rem}
-nav a{color:#fff;margin-right:1.2rem;text-decoration:none;font-weight:bold}
+
+nav{text-align:center;display:flex;justify-content:center}
+nav a{color:#D4AF37;margin-right:1rem;text-decoration:none;font-weight:bold}
 nav a:hover{text-decoration:underline}
+
 main{max-width:900px;margin:2rem auto;padding:0 1rem}
-table{width:100%;border-collapse:collapse;background:#fff;margin:1rem 0}
-th,td{padding:.6rem;border-bottom:1px solid #ddd;text-align:left}
-th{background:#f0e4d0}
-form{background:#fff;padding:1rem;border:1px solid #ddd;margin:1rem 0}
+
+table{width:100%;border-collapse:collapse;background:#D8BFD8;colour:#000;margin:1rem 0}
+th,td{padding:.6rem;border:1px solid #D4AF37;text-align:left}
+th{background:#A390A3}
+
+form{background:#D8BFD8;padding:1rem;border:1px solid #D4AF37;margin:1rem 0}
 label{display:block;margin:.5rem 0 .2rem}
 input,select{padding:.4rem;width:100%;max-width:300px}
-button{background:#8b1e1e;color:#fff;border:0;padding:.5rem 1rem;cursor:pointer;margin-top:.8rem}
+button{background:#A390A3;color:#000;border:1px solid #D4AF37;padding:.5rem 1rem;cursor:pointer;margin-top:.8rem}
 .inline{display:inline;padding:0;border:0;margin:0;background:none}
+
 .msg{padding:.6rem;background:#e3f4e3;border:1px solid #9c9}
 .err{background:#fbe3e3;border-color:#c99}
-footer{text-align:center;padding:1rem;color:#777}
+
+footer{text-align:center;padding:1rem;color:#3B3B3B}
+
 @media(max-width:600px){th,td{font-size:.85rem;padding:.4rem}}
