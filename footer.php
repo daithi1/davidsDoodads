@@ -1,3 +1,3 @@
 </main>
-<footer>&copy; <?= date('Y') ?> La Trattoria &middot; Student project</footer>
+<footer>&copy; <?= date('Y') ?> David's Doodads &middot; Student project</footer>
 </body></html>
