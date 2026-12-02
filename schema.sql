@@ -49,17 +49,15 @@ CREATE TABLE order_items (
   FOREIGN KEY (product_id) REFERENCES products(product_id)
 );
 
-INSERT INTO categories(name) VALUES ('Clocks'),('Gloves'),('Money'),('Bike Wheels'),('Menorahs'),;
+INSERT INTO categories(name) VALUES ('Clocks'),('Gloves'),('Money'),('Food'),('Menorahs'),;
 INSERT INTO products(category_id,name,description,price,stock) VALUES
-(1,'Vintage Cuckoo Clock','Hand made by my granny in 1949',200.00,3),
+(1,'Vintage Cuckoo Clock','Hand made by my granny in 1949, absolute weapon at clockmaking',200.00,3),
 (1,'Mahogany Grandfather Clock','A true masterpiece of horology and craftsmanship',1500.00,5),
 (2,'Right hand glove','The finest right hand glove in all of Limerick. Manufactured right here at Davids Doodads. Left hand glove not included',10.50,50),
-(2,'Beef Burger','Cheddar, house sauce, fries',15.00,0),
-(2,'Mushroom Risotto','Arborio rice, parmesan',14.00,1),
-(3,'Tiramisu','Classic, mascarpone',7.00,1),
-(3,'Chocolate Brownie','Vanilla ice cream',6.50,1),
-(4,'Sparkling Water','500ml',3.00,1),
-(4,'House Red Wine','Glass',6.50,1);
+(2,'Left hand glove','The finest left hand glove in all of Limerick. Manufactured right here at Davids Doodads. Right hand glove not included',100.00,0),
+(3,'10 Euro','The best 10 euro notes in Ireland, or your money back guaranteed!',20.00,60),
+(4,'Vintage Papa Johns slice','Aged for 10 years, with an exquisite earthy taste and squishy texture',500.00,7),
+(4,'Half eaten rotisserie chicken','taste tested by Maurice for quality assurance',10.50,1);
 INSERT INTO customers(name,email,phone) VALUES
 ('Aoife Byrne','aoife@example.com','0851234567'),
 ('Sean Murphy','sean@example.com','0867654321');
