@@ -1,4 +1,4 @@
-# La Trattoria – Restaurant Database & PHP Website
+# David's Doodads – the best Trinkets and Knicknacks in Limerick
 
 ## 1. Flat file (starting point)
 One row per ordered item, all data repeated:
