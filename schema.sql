@@ -46,7 +46,7 @@ CREATE TABLE order_items (
   FOREIGN KEY (product_id) REFERENCES products(product_id)
 );
 
-INSERT INTO categories(name) VALUES ('Clocks'),('Gloves'),('Money'),('Food'),('Menorahs'),('Trinkets'),('Puzzles'),('Decoration');
+INSERT INTO categories(name) VALUES ('Clocks'),('Gloves'),('Money'),('Food'),('Toys'),('Puzzles'),('Decoration'),('Menorahs');
 INSERT INTO products(category_id,name,description,price,stock) VALUES
 (1,'Vintage Cuckoo Clock','Hand made by my granny in 1949, absolute weapon at clockmaking',200.00,3),
 (1,'Mahogany Grandfather Clock','A true masterpiece of horology and craftsmanship',1500.00,5),
