@@ -10,7 +10,7 @@ $st = $pdo->prepare($sql); $st->execute($params); $items = $st->fetchAll(); ?>
 <h2>Browse Items</h2>
 <form method="get">
   <label for="category">Category</label>
-  <select name="category" id="category"><option value="0">All</option>
+  <select name="category" id="category" onchange="this.form.submit()"><option value="0">All</option>
   <?php foreach ($cats as $c): ?>
     <option value="<?= $c['category_id'] ?>" <?= $cat == $c['category_id'] ? 'selected' : '' ?>><?= h($c['name']) ?></option>
   <?php endforeach; ?></select>
