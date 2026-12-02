@@ -1,10 +1,10 @@
-<?php $title = 'Orders'; include 'header.php';
+<?php $title = 'Pre-Orders'; include 'header.php';
 $orders = $pdo->query('SELECT o.order_id, o.order_date, c.name FROM orders o
           JOIN customers c ON c.customer_id = o.customer_id ORDER BY o.order_date DESC')->fetchAll();
 $sel = (int)($_GET['order'] ?? 0); ?>
-<h2>Order lookup</h2>
+<h2>Pre-Orders</h2>
 <form method="get">
-  <label for="order">Select an order</label>
+  <label for="order">Select Pre-Order</label>
   <select name="order" id="order">
   <?php foreach ($orders as $o): ?>
     <option value="<?= $o['order_id'] ?>" <?= $sel == $o['order_id'] ? 'selected' : '' ?>>
