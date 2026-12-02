@@ -22,4 +22,4 @@ $sel = (int)($_GET['order'] ?? 0); ?>
 <td><?= (int)$l['quantity'] ?></td><td>&euro;<?= number_format($l['line_total'], 2) ?></td></tr>
 <?php endforeach; ?>
 <tr><th colspan="3">Order total</th><th>&euro;<?= number_format($total, 2) ?></th></tr></table>
-<?php endif; include 'footer.php'; ?>
+<?php endif;?>
