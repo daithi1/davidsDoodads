@@ -100,3 +100,4 @@ footer {
     padding:.4rem
   }
 }
+.thumb { width: 80px; height: 80px; object-fit: cover; }
