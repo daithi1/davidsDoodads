@@ -14,7 +14,7 @@ $sel = (int)($_GET['order'] ?? 0); ?>
 </form>
 <?php if ($sel):
   $st = $pdo->prepare('SELECT m.name, m.price, oi.quantity, m.price * oi.quantity AS line_total
-        FROM order_items oi JOIN products m ON m.item_id = oi.item_id WHERE oi.order_id = ?');
+        FROM order_items oi JOIN products m ON m.product_id = oi.product_id WHERE oi.order_id = ?');
   $st->execute([$sel]); $lines = $st->fetchAll(); $total = 0; ?>
 <table><tr><th>Item</th><th>Price</th><th>Qty</th><th>Total</th></tr>
 <?php foreach ($lines as $l): $total += $l['line_total']; ?>
