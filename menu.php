@@ -1,11 +1,11 @@
 <?php $title = 'Davids Doodads'; include 'header.php';
 $cats = $pdo->query('SELECT * FROM categories ORDER BY category_id')->fetchAll();
 $cat = (int)($_GET['category'] ?? 0);
-$sql = 'SELECT m.name, m.description, m.price, c.name AS category
-        FROM menu_items m JOIN categories c ON c.category_id = m.category_id WHERE 1=1';
+$sql = 'SELECT p.name, p.description, p.price, c.name AS category
+        FROM products p JOIN categories c ON c.category_id = p.category_id WHERE 1=1';
 $params = [];
-if ($cat) { $sql .= ' AND m.category_id = ?'; $params[] = $cat; }
-$sql .= ' ORDER BY c.category_id, m.name';
+if ($cat) { $sql .= ' AND p.category_id = ?'; $params[] = $cat; }
+$sql .= ' ORDER BY c.category_id, p.name';
 $st = $pdo->prepare($sql); $st->execute($params); $items = $st->fetchAll(); ?>
 <h2>Menu</h2>
 <form method="get">
