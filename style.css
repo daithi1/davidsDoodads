@@ -4,7 +4,7 @@
 body {
   font-family:Georgia,Serif;
   margin:0;background:linear-gradient(to bottom,#E9C7CF,#fff) no-repeat fixed;
-  colour:000000
+  color:000000
 }
 header {
   font-family:Lucida Handwriting,Cursive;
@@ -39,7 +39,7 @@ table {
   width:100%;
   border-collapse:collapse;
   background:#D8BFD8;
-  colour:#000;
+  color:#000;
   margin:1rem 0
 }
 th,td {
