@@ -6,5 +6,5 @@
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>David's Doodads</h1>
-<nav><a href="index.php">Home</a><a href="menu.php">Menu</a><a href="orders.php">Orders</a><a href="reservations.php">Reservations</a></nav></header>
+<nav><a href="index.php">Home</a><a href="items.php">Items</a><a href="orders.php">Orders</a><a href="reservations.php">Reservations</a></nav></header>
 <main>
