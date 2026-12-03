@@ -22,16 +22,6 @@ CREATE TABLE customers (
   email VARCHAR(100) NOT NULL UNIQUE,
   phone VARCHAR(20)
 );
-
-CREATE TABLE reservations (
-  reservation_id INT AUTO_INCREMENT PRIMARY KEY,
-  customer_id INT NOT NULL,
-  res_date DATE NOT NULL,
-  res_time TIME NOT NULL,
-  party_size INT NOT NULL,
-  status ENUM('Confirmed','Cancelled') NOT NULL DEFAULT 'Confirmed',
-  FOREIGN KEY (customer_id) REFERENCES customers(customer_id)
-);
 CREATE TABLE orders (
   order_id INT AUTO_INCREMENT PRIMARY KEY,
   customer_id INT NOT NULL,
@@ -68,7 +58,5 @@ INSERT INTO products(category_id,name,description,price,stock,image) VALUES
 INSERT INTO customers(name,email,phone) VALUES
 ('Aoife Byrne','aoife@example.com','0851234567'),
 ('Sean Murphy','sean@example.com','0867654321');
-INSERT INTO reservations(customer_id,res_date,res_time,party_size) VALUES
-(1,'2026-12-05','19:00',4),(2,'2026-12-05','20:00',2);
 INSERT INTO orders(customer_id,order_date) VALUES (1,'2026-11-20 19:30:00'),(2,'2026-11-21 20:15:00');
 INSERT INTO order_items VALUES (1,3,2),(1,4,2),(1,6,2),(2,5,1),(2,7,2);
