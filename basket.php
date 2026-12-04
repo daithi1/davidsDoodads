@@ -1,6 +1,5 @@
 <?php $title = 'Basket'; include 'header.php';
 
-// Handle quantity changes
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   if (($_POST['action'] ?? '') === 'update') {
     cart_set((int)$_POST['product_id'], (int)$_POST['qty']);
@@ -9,7 +8,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   }
 }
 
-// Success / error banners from checkout.php redirects
 $ordered = (int)($_GET['ordered'] ?? 0);
 $error   = $_GET['error'] ?? '';
 
