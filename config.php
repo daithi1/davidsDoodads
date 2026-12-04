@@ -1,6 +1,5 @@
 <?php
-session_start();//session started for the basket tab
-// Database connection (edit user/password for your server)
+session_start();
 try {
     $pdo = new PDO('mysql:host=localhost;dbname=doodads;charset=utf8mb4', 'root', '', [
         PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
@@ -25,4 +24,3 @@ function cart_set(int $pid, int $qty): void {
 function cart_clear(): void { unset($_SESSION['cart']); }
 function cart_count(): int { return array_sum(cart_get()); }
 
-//all of these keep the cart out of the pages
