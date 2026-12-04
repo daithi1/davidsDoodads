@@ -6,7 +6,6 @@ $orders   = [];
 $itemsByOrder = [];
 
 if ($searched) {
-  //pull orders for this email, newest first
   $st = $pdo->prepare(
     'SELECT o.order_id, o.order_date, c.name, c.email
     FROM orders o
@@ -17,7 +16,6 @@ if ($searched) {
   $st->execute([$email]);
   $orders = $st->fetchAll();
 
-  //pull the line items for those orders in one query
   if ($orders) {
     $ids = array_column($orders, 'order_id');
     $ph  = implode(',', array_fill(0, count($ids), '?'));
