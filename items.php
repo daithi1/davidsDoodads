@@ -1,6 +1,5 @@
 <?php $title = 'Browse Items'; include 'header.php';
 
-//handles add to basket POST
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['add_to_cart'])) {
   $pid = (int)$_POST['product_id'];
   $st = $pdo->prepare('SELECT stock FROM products WHERE product_id = ?');
@@ -63,13 +62,11 @@ $st = $pdo->prepare($sql); $st->execute($params); $items = $st->fetchAll();
 </table>
 
 <script>
-//delegated listener - ONE copy, handles every .add-form on the page
 document.addEventListener('submit', async (e) => {
   const form = e.target.closest('.add-form');
   if (!form) return;
   e.preventDefault();
 
-  //shows "Added!" above the button
   let note = form.querySelector('.added-note');
   if (!note) {
     note = document.createElement('div');
